@@ -1,25 +1,7 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-venv/
-.venv/
-*.db
-
-# Node
 node_modules/
+__pycache__/
+*.db
+*.pyc
 dist/
-.vite/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Data
-*.sqlite
-data/
+.pytest_cache/
+.venv/

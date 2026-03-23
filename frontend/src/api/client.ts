@@ -1,5 +1,10 @@
-const API_BASE = 'http://localhost:8000/api';
-export const WS_BASE = 'ws://localhost:8000/ws';
+const API_BASE = import.meta.env.VITE_API_URL
+  ? `${import.meta.env.VITE_API_URL}/api`
+  : '/api';
+
+export const WS_BASE = import.meta.env.VITE_API_URL
+  ? `${import.meta.env.VITE_API_URL.replace(/^http/, 'ws')}/ws`
+  : `ws://${window.location.host}/ws`;
 
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
   const res = await fetch(url, {
